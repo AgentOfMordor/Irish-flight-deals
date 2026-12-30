@@ -1,0 +1,6 @@
+{
+  "name": "ÉireFare",
+  "description": "Daily summary of the cheapest, best-value flights from Dublin, Cork, and Shannon airports across Europe, APAC, and the Americas by cabin class.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
