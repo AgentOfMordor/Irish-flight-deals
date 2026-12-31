@@ -11,7 +11,7 @@ permissions:
 
 jobs:
   refresh-daily-deals:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-latest --legacy-peer-deps
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
