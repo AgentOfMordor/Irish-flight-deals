@@ -1,8 +1,187 @@
 {
-  "source": "reference",
-  "fetchedAt": "2026-12-30T06:30:00.000Z",
-  "editionDate": "2026-12-30",
-  "editionLabel": "Today · 30 Dec",
-  "fullDate": "Wednesday, 30 December 2026",
-  "overrides": []
+  "source": "live",
+  "fetchedAt": "2026-12-31T19:38:21.000Z",
+  "editionDate": "2026-12-31",
+  "editionLabel": "Today · 31 Dec",
+  "fullDate": "Thursday, 31 December 2026",
+  "overrides": [
+    {
+      "routeId": "dub-lis",
+      "cabin": "economy",
+      "fareEur": 157,
+      "airline": "KLM",
+      "stops": 1,
+      "stopAirport": "AMS",
+      "outboundIso": "2027-01-28",
+      "returnIso": "2027-02-01",
+      "outboundDate": "28 Jan",
+      "returnDate": "01 Feb",
+      "totalDuration": "17h 15m",
+      "lastUpdated": "2026-12-31T19:38:23.058Z",
+      "outbound": {
+        "departTime": "17:15",
+        "arriveTime": "10:30",
+        "nextDayArrival": true,
+        "flightNumber": "KL 1142 / KL 1579",
+        "aircraft": "Airbus A321neo",
+        "duration": "17h 15m",
+        "layover": "12h 35m in AMS"
+      }
+    },
+    {
+      "routeId": "dub-mxp",
+      "cabin": "economy",
+      "fareEur": 76,
+      "airline": "Ryanair",
+      "stops": 0,
+      "outboundIso": "2027-02-01",
+      "returnIso": "2027-02-04",
+      "outboundDate": "01 Feb",
+      "returnDate": "04 Feb",
+      "totalDuration": "2h 30m",
+      "lastUpdated": "2026-12-31T19:38:24.789Z",
+      "outbound": {
+        "departTime": "10:00",
+        "arriveTime": "13:30",
+        "nextDayArrival": false,
+        "flightNumber": "FR 1454",
+        "aircraft": "Boeing 737",
+        "duration": "2h 30m"
+      }
+    },
+    {
+      "routeId": "dub-vie",
+      "cabin": "economy",
+      "fareEur": 145,
+      "airline": "Ryanair",
+      "stops": 0,
+      "outboundIso": "2027-02-04",
+      "returnIso": "2027-02-07",
+      "outboundDate": "04 Feb",
+      "returnDate": "07 Feb",
+      "totalDuration": "2h 45m",
+      "lastUpdated": "2026-12-31T19:38:27.143Z",
+      "outbound": {
+        "departTime": "18:15",
+        "arriveTime": "22:00",
+        "nextDayArrival": false,
+        "flightNumber": "FR 7337",
+        "aircraft": "Airbus A320",
+        "duration": "2h 45m"
+      }
+    },
+    {
+      "routeId": "ork-ams",
+      "cabin": "economy",
+      "fareEur": 217,
+      "airline": "KLM",
+      "stops": 0,
+      "outboundIso": "2027-01-30",
+      "returnIso": "2027-02-02",
+      "outboundDate": "30 Jan",
+      "returnDate": "02 Feb",
+      "totalDuration": "1h 40m",
+      "lastUpdated": "2026-12-31T19:38:31.416Z",
+      "outbound": {
+        "departTime": "11:15",
+        "arriveTime": "13:55",
+        "nextDayArrival": false,
+        "flightNumber": "KL 1128",
+        "aircraft": "Embraer 195 E2",
+        "duration": "1h 40m"
+      }
+    },
+    {
+      "routeId": "ork-fao",
+      "cabin": "economy",
+      "fareEur": 386,
+      "airline": "KLM",
+      "stops": 1,
+      "stopAirport": "AMS",
+      "outboundIso": "2027-01-26",
+      "returnIso": "2027-01-30",
+      "outboundDate": "26 Jan",
+      "returnDate": "30 Jan",
+      "totalDuration": "7h 50m",
+      "lastUpdated": "2026-12-31T19:38:29.262Z",
+      "outbound": {
+        "departTime": "06:00",
+        "arriveTime": "13:50",
+        "nextDayArrival": false,
+        "flightNumber": "KL 1126 / HV 5357",
+        "aircraft": "Embraer 195 E2 / Airbus A321neo",
+        "duration": "7h 50m",
+        "layover": "2h 55m in AMS"
+      }
+    },
+    {
+      "routeId": "ork-fco",
+      "cabin": "economy",
+      "fareEur": 207,
+      "airline": "KLM",
+      "stops": 1,
+      "stopAirport": "AMS",
+      "outboundIso": "2027-02-03",
+      "returnIso": "2027-02-07",
+      "outboundDate": "03 Feb",
+      "returnDate": "07 Feb",
+      "totalDuration": "11h 00m",
+      "lastUpdated": "2026-12-31T19:38:33.618Z",
+      "outbound": {
+        "departTime": "11:15",
+        "arriveTime": "23:15",
+        "nextDayArrival": false,
+        "flightNumber": "KL 1128 / KL 1609",
+        "aircraft": "Embraer 195 E2 / Boeing 737",
+        "duration": "11h 00m",
+        "layover": "7h 10m in AMS"
+      }
+    },
+    {
+      "routeId": "snn-cdg",
+      "cabin": "economy",
+      "fareEur": 538,
+      "airline": "Aer Lingus",
+      "stops": 1,
+      "stopAirport": "LHR",
+      "outboundIso": "2027-02-02",
+      "returnIso": "2027-02-05",
+      "outboundDate": "02 Feb",
+      "returnDate": "05 Feb",
+      "totalDuration": "5h 00m",
+      "lastUpdated": "2026-12-31T19:38:46.791Z",
+      "outbound": {
+        "departTime": "07:50",
+        "arriveTime": "13:50",
+        "nextDayArrival": false,
+        "flightNumber": "EI 380 / BA 308",
+        "aircraft": "Airbus A321neo / Airbus A320",
+        "duration": "5h 00m",
+        "layover": "2h 15m in LHR"
+      }
+    },
+    {
+      "routeId": "snn-opo",
+      "cabin": "economy",
+      "fareEur": 808,
+      "airline": "Aer Lingus",
+      "stops": 1,
+      "stopAirport": "LHR",
+      "outboundIso": "2027-01-29",
+      "returnIso": "2027-02-02",
+      "outboundDate": "29 Jan",
+      "returnDate": "02 Feb",
+      "totalDuration": "19h 55m",
+      "lastUpdated": "2026-12-31T19:38:41.290Z",
+      "outbound": {
+        "departTime": "20:05",
+        "arriveTime": "16:00",
+        "nextDayArrival": true,
+        "flightNumber": "EI 388 / IB 714 / IB 547",
+        "aircraft": "Airbus A321 / Airbus A320",
+        "duration": "19h 55m",
+        "layover": "13h 20m in LHR"
+      }
+    }
+  ]
 }
