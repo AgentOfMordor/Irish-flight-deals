@@ -11,7 +11,7 @@ permissions:
 
 jobs:
   refresh-daily-deals:
-    runs-on: ubuntu-latest --legacy-peer-deps
+    runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -22,7 +22,7 @@ jobs:
           node-version: '22'
 
       - name: Install dependencies
-        run: npm install
+        run: npm install --legacy-peer-deps
 
       - name: Refresh 8 oldest routes via SerpApi Google Flights
         env:
