@@ -1,10 +1,33 @@
 {
   "source": "live",
-  "fetchedAt": "2026-12-31T19:38:21.000Z",
-  "editionDate": "2026-12-31",
-  "editionLabel": "Today · 31 Dec",
-  "fullDate": "Thursday, 31 December 2026",
+  "fetchedAt": "2027-01-01T06:46:22.294Z",
+  "editionDate": "2027-01-01",
+  "editionLabel": "Today · 01 Jan",
+  "fullDate": "Friday, 1 January 2027",
   "overrides": [
+    {
+      "routeId": "dub-hnd",
+      "cabin": "economy",
+      "fareEur": 980,
+      "airline": "Qatar Airways",
+      "stops": 1,
+      "stopAirport": "DOH",
+      "outboundIso": "2027-02-15",
+      "returnIso": "2027-02-25",
+      "outboundDate": "15 Feb",
+      "returnDate": "25 Feb",
+      "totalDuration": "30h 10m",
+      "lastUpdated": "2027-01-01T06:46:31.189Z",
+      "outbound": {
+        "departTime": "07:45",
+        "arriveTime": "22:55",
+        "nextDayArrival": true,
+        "flightNumber": "QR 20 / QR 812",
+        "aircraft": "Boeing 787 / Boeing 777",
+        "duration": "30h 10m",
+        "layover": "13h 50m in DOH"
+      }
+    },
     {
       "routeId": "dub-lis",
       "cabin": "economy",
@@ -50,6 +73,52 @@
       }
     },
     {
+      "routeId": "dub-sin",
+      "cabin": "economy",
+      "fareEur": 653,
+      "airline": "Turkish Airlines",
+      "stops": 1,
+      "stopAirport": "IST",
+      "outboundIso": "2027-02-18",
+      "returnIso": "2027-02-27",
+      "outboundDate": "18 Feb",
+      "returnDate": "27 Feb",
+      "totalDuration": "16h 40m",
+      "lastUpdated": "2027-01-01T06:46:34.201Z",
+      "outbound": {
+        "departTime": "06:10",
+        "arriveTime": "06:50",
+        "nextDayArrival": true,
+        "flightNumber": "TK 1174 / TK 22",
+        "aircraft": "Boeing 737MAX 8 Passenger / Airbus A350",
+        "duration": "16h 40m",
+        "layover": "1h 35m in IST"
+      }
+    },
+    {
+      "routeId": "dub-syd",
+      "cabin": "economy",
+      "fareEur": 672,
+      "airline": "China Eastern",
+      "stops": 1,
+      "stopAirport": "PVG",
+      "outboundIso": "2027-02-22",
+      "returnIso": "2027-03-09",
+      "outboundDate": "22 Feb",
+      "returnDate": "09 Mar",
+      "totalDuration": "38h 00m",
+      "lastUpdated": "2027-01-01T06:46:45.325Z",
+      "outbound": {
+        "departTime": "09:00",
+        "arriveTime": "10:00",
+        "nextDayArrival": true,
+        "flightNumber": "MU 232 / MU 561",
+        "aircraft": "Airbus A350",
+        "duration": "38h 00m",
+        "layover": "16h 05m in PVG"
+      }
+    },
+    {
       "routeId": "dub-vie",
       "cabin": "economy",
       "fareEur": 145,
@@ -89,6 +158,29 @@
         "flightNumber": "KL 1128",
         "aircraft": "Embraer 195 E2",
         "duration": "1h 40m"
+      }
+    },
+    {
+      "routeId": "ork-bkk",
+      "cabin": "economy",
+      "fareEur": 1195,
+      "airline": "KLM",
+      "stops": 1,
+      "stopAirport": "AMS",
+      "outboundIso": "2027-02-16",
+      "returnIso": "2027-02-27",
+      "outboundDate": "16 Feb",
+      "returnDate": "27 Feb",
+      "totalDuration": "15h 50m",
+      "lastUpdated": "2027-01-01T06:46:47.862Z",
+      "outbound": {
+        "departTime": "11:15",
+        "arriveTime": "10:05",
+        "nextDayArrival": true,
+        "flightNumber": "KL 1128 / KL 843",
+        "aircraft": "Embraer 195 E2 / Boeing 777",
+        "duration": "15h 50m",
+        "layover": "3h 00m in AMS"
       }
     },
     {
@@ -138,6 +230,52 @@
       }
     },
     {
+      "routeId": "ork-icn",
+      "cabin": "economy",
+      "fareEur": 882,
+      "airline": "KLM",
+      "stops": 1,
+      "stopAirport": "AMS",
+      "outboundIso": "2027-02-24",
+      "returnIso": "2027-03-05",
+      "outboundDate": "24 Feb",
+      "returnDate": "05 Mar",
+      "totalDuration": "14h 40m",
+      "lastUpdated": "2027-01-01T06:46:56.095Z",
+      "outbound": {
+        "departTime": "17:15",
+        "arriveTime": "16:55",
+        "nextDayArrival": true,
+        "flightNumber": "KL 1130 / KL 855",
+        "aircraft": "Embraer 195 E2 / Boeing 787",
+        "duration": "14h 40m",
+        "layover": "1h 00m in AMS"
+      }
+    },
+    {
+      "routeId": "ork-nrt",
+      "cabin": "economy",
+      "fareEur": 1016,
+      "airline": "KLM",
+      "stops": 1,
+      "stopAirport": "AMS",
+      "outboundIso": "2027-02-20",
+      "returnIso": "2027-03-02",
+      "outboundDate": "20 Feb",
+      "returnDate": "02 Mar",
+      "totalDuration": "33h 30m",
+      "lastUpdated": "2027-01-01T06:46:52.513Z",
+      "outbound": {
+        "departTime": "17:15",
+        "arriveTime": "11:45",
+        "nextDayArrival": true,
+        "flightNumber": "KL 1130 / KL 861",
+        "aircraft": "Embraer 195 E2 / Boeing 777",
+        "duration": "33h 30m",
+        "layover": "18h 15m in AMS"
+      }
+    },
+    {
       "routeId": "snn-cdg",
       "cabin": "economy",
       "fareEur": 538,
@@ -161,6 +299,27 @@
       }
     },
     {
+      "routeId": "snn-krk",
+      "cabin": "economy",
+      "fareEur": 68,
+      "airline": "Ryanair",
+      "stops": 0,
+      "outboundIso": "2027-02-07",
+      "returnIso": "2027-02-11",
+      "outboundDate": "07 Feb",
+      "returnDate": "11 Feb",
+      "totalDuration": "3h 05m",
+      "lastUpdated": "2027-01-01T06:46:23.652Z",
+      "outbound": {
+        "departTime": "17:25",
+        "arriveTime": "21:30",
+        "nextDayArrival": false,
+        "flightNumber": "FR 3327",
+        "aircraft": "Boeing 737",
+        "duration": "3h 05m"
+      }
+    },
+    {
       "routeId": "snn-opo",
       "cabin": "economy",
       "fareEur": 808,
@@ -181,6 +340,29 @@
         "aircraft": "Airbus A321 / Airbus A320",
         "duration": "19h 55m",
         "layover": "13h 20m in LHR"
+      }
+    },
+    {
+      "routeId": "snn-sin",
+      "cabin": "economy",
+      "fareEur": 898,
+      "airline": "Aer Lingus",
+      "stops": 1,
+      "stopAirport": "LHR",
+      "outboundIso": "2027-02-17",
+      "returnIso": "2027-02-27",
+      "outboundDate": "17 Feb",
+      "returnDate": "27 Feb",
+      "totalDuration": "24h 15m",
+      "lastUpdated": "2027-01-01T06:47:02.436Z",
+      "outbound": {
+        "departTime": "07:50",
+        "arriveTime": "16:05",
+        "nextDayArrival": true,
+        "flightNumber": "EI 380 / BA 11",
+        "aircraft": "Airbus A321neo / Airbus A380",
+        "duration": "24h 15m",
+        "layover": "9h 30m in LHR"
       }
     }
   ]
