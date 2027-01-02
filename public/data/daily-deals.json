@@ -1,9 +1,9 @@
 {
   "source": "live",
-  "fetchedAt": "2027-01-01T06:46:22.294Z",
-  "editionDate": "2027-01-01",
-  "editionLabel": "Today · 01 Jan",
-  "fullDate": "Friday, 1 January 2027",
+  "fetchedAt": "2027-01-02T06:26:29.505Z",
+  "editionDate": "2027-01-02",
+  "editionLabel": "Today · 02 Jan",
+  "fullDate": "Saturday, 2 January 2027",
   "overrides": [
     {
       "routeId": "dub-hnd",
@@ -26,6 +26,27 @@
         "aircraft": "Boeing 787 / Boeing 777",
         "duration": "30h 10m",
         "layover": "13h 50m in DOH"
+      }
+    },
+    {
+      "routeId": "dub-jfk",
+      "cabin": "economy",
+      "fareEur": 476,
+      "airline": "Aer Lingus",
+      "stops": 0,
+      "outboundIso": "2027-02-07",
+      "returnIso": "2027-02-13",
+      "outboundDate": "07 Feb",
+      "returnDate": "13 Feb",
+      "totalDuration": "7h 44m",
+      "lastUpdated": "2027-01-02T06:26:51.342Z",
+      "outbound": {
+        "departTime": "11:15",
+        "arriveTime": "13:59",
+        "nextDayArrival": false,
+        "flightNumber": "EI 105",
+        "aircraft": "Airbus A330",
+        "duration": "7h 44m"
       }
     },
     {
@@ -70,6 +91,29 @@
         "flightNumber": "FR 1454",
         "aircraft": "Boeing 737",
         "duration": "2h 30m"
+      }
+    },
+    {
+      "routeId": "dub-sfo",
+      "cabin": "economy",
+      "fareEur": 486,
+      "airline": "Lufthansa",
+      "stops": 1,
+      "stopAirport": "FRA",
+      "outboundIso": "2027-02-14",
+      "returnIso": "2027-02-23",
+      "outboundDate": "14 Feb",
+      "returnDate": "23 Feb",
+      "totalDuration": "15h 25m",
+      "lastUpdated": "2027-01-02T06:26:53.684Z",
+      "outbound": {
+        "departTime": "05:10",
+        "arriveTime": "12:35",
+        "nextDayArrival": false,
+        "flightNumber": "LH 983 / LH 454",
+        "aircraft": "Airbus A320neo / Airbus A350",
+        "duration": "15h 25m",
+        "layover": "2h 00m in FRA"
       }
     },
     {
@@ -137,6 +181,27 @@
         "flightNumber": "FR 7337",
         "aircraft": "Airbus A320",
         "duration": "2h 45m"
+      }
+    },
+    {
+      "routeId": "dub-yyz",
+      "cabin": "economy",
+      "fareEur": 433,
+      "airline": "Aer Lingus",
+      "stops": 0,
+      "outboundIso": "2027-02-11",
+      "returnIso": "2027-02-19",
+      "outboundDate": "11 Feb",
+      "returnDate": "19 Feb",
+      "totalDuration": "7h 45m",
+      "lastUpdated": "2027-01-02T06:26:47.962Z",
+      "outbound": {
+        "departTime": "13:05",
+        "arriveTime": "15:50",
+        "nextDayArrival": false,
+        "flightNumber": "EI 127",
+        "aircraft": "Airbus A321neo",
+        "duration": "7h 45m"
       }
     },
     {
@@ -276,6 +341,27 @@
       }
     },
     {
+      "routeId": "snn-bos",
+      "cabin": "economy",
+      "fareEur": 401,
+      "airline": "Aer Lingus",
+      "stops": 0,
+      "outboundIso": "2027-02-09",
+      "returnIso": "2027-02-15",
+      "outboundDate": "09 Feb",
+      "returnDate": "15 Feb",
+      "totalDuration": "7h 15m",
+      "lastUpdated": "2027-01-02T06:26:38.236Z",
+      "outbound": {
+        "departTime": "14:00",
+        "arriveTime": "16:15",
+        "nextDayArrival": false,
+        "flightNumber": "EI 135",
+        "aircraft": "Airbus A321neo",
+        "duration": "7h 15m"
+      }
+    },
+    {
       "routeId": "snn-cdg",
       "cabin": "economy",
       "fareEur": 538,
@@ -296,6 +382,75 @@
         "aircraft": "Airbus A321neo / Airbus A320",
         "duration": "5h 00m",
         "layover": "2h 15m in LHR"
+      }
+    },
+    {
+      "routeId": "snn-hkg",
+      "cabin": "economy",
+      "fareEur": 804,
+      "airline": "Aer Lingus",
+      "stops": 1,
+      "stopAirport": "LHR",
+      "outboundIso": "2027-02-26",
+      "returnIso": "2027-03-07",
+      "outboundDate": "26 Feb",
+      "returnDate": "07 Mar",
+      "totalDuration": "24h 00m",
+      "lastUpdated": "2027-01-02T06:26:36.616Z",
+      "outbound": {
+        "departTime": "07:50",
+        "arriveTime": "15:50",
+        "nextDayArrival": true,
+        "flightNumber": "EI 380 / BA 31",
+        "aircraft": "Airbus A321neo / Airbus A350",
+        "duration": "24h 00m",
+        "layover": "9h 40m in LHR"
+      }
+    },
+    {
+      "routeId": "snn-hnd",
+      "cabin": "economy",
+      "fareEur": 1487,
+      "airline": "Aer Lingus",
+      "stops": 1,
+      "stopAirport": "LHR",
+      "outboundIso": "2027-02-22",
+      "returnIso": "2027-03-04",
+      "outboundDate": "22 Feb",
+      "returnDate": "04 Mar",
+      "totalDuration": "38h 50m",
+      "lastUpdated": "2027-01-02T06:26:32.809Z",
+      "outbound": {
+        "departTime": "07:50",
+        "arriveTime": "07:40",
+        "nextDayArrival": true,
+        "flightNumber": "EI 380 / JL 42",
+        "aircraft": "Airbus A321neo / Airbus A350",
+        "duration": "38h 50m",
+        "layover": "23h 35m in LHR"
+      }
+    },
+    {
+      "routeId": "snn-jfk",
+      "cabin": "economy",
+      "fareEur": 547,
+      "airline": "Aer Lingus",
+      "stops": 1,
+      "stopAirport": "BOS",
+      "outboundIso": "2027-02-12",
+      "returnIso": "2027-02-18",
+      "outboundDate": "12 Feb",
+      "returnDate": "18 Feb",
+      "totalDuration": "11h 49m",
+      "lastUpdated": "2027-01-02T06:26:42.226Z",
+      "outbound": {
+        "departTime": "14:00",
+        "arriveTime": "20:49",
+        "nextDayArrival": false,
+        "flightNumber": "EI 135 / AA 4465",
+        "aircraft": "Airbus A321 / Embraer 175",
+        "duration": "11h 49m",
+        "layover": "2h 57m in BOS"
       }
     },
     {
@@ -340,6 +495,29 @@
         "aircraft": "Airbus A321 / Airbus A320",
         "duration": "19h 55m",
         "layover": "13h 20m in LHR"
+      }
+    },
+    {
+      "routeId": "snn-ord",
+      "cabin": "economy",
+      "fareEur": 597,
+      "airline": "Aer Lingus",
+      "stops": 1,
+      "stopAirport": "BOS",
+      "outboundIso": "2027-02-15",
+      "returnIso": "2027-02-22",
+      "outboundDate": "15 Feb",
+      "returnDate": "22 Feb",
+      "totalDuration": "12h 19m",
+      "lastUpdated": "2027-01-02T06:26:45.890Z",
+      "outbound": {
+        "departTime": "14:00",
+        "arriveTime": "20:19",
+        "nextDayArrival": false,
+        "flightNumber": "EI 135 / AA 1277",
+        "aircraft": "Airbus A321neo / Boeing 737MAX 8 Passenger",
+        "duration": "12h 19m",
+        "layover": "1h 36m in BOS"
       }
     },
     {
